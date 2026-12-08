@@ -4,6 +4,8 @@ Craig Vander Galien identified the five-part telegram w791 as Stockholm *Satzbuc
 
 The numerical replay traces all 171 declared groups through the key. In Vander Galien’s transcription, 65 positions match values in four earlier SBi messages and one gives the numeral 27. Those 66 positions (38.6%) include punctuation and word endings. Lasry’s edition supplies glosses at 165 positions, including some that depend on restored digits. [Replay with the 66 glosses](replay.tsv) · [Attestations in the earlier messages](attestations.tsv)
 
+**Archived:** [doi:10.5281/zenodo.24962245](https://doi.org/10.5281/zenodo.24962245) (version 1.0.0; all versions: [doi:10.5281/zenodo.24962244](https://doi.org/10.5281/zenodo.24962244)).
+
 ## Historical setting
 
 The German Supreme Army Command sent telegram Nr. 34298 P. IV to the German military attaché in Stockholm. The surviving American record gives the five parts together. Relay copies from Christiania preserve some figures lost or damaged on the Stockholm sheet. [Stockholm sheet, NARA M367 roll 141, frame 1264](https://catalog.archives.gov/medialz/dc-metro/rg-059/M367/M367_Box_4_122-175/M367_Roll141/M367_Roll141-1264.jpg) · [Sources and rights](SOURCES_AND_RIGHTS.md)
