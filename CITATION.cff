@@ -1,0 +1,18 @@
+cff-version: 1.2.0
+message: "Please cite this edition when using its transcription, tables or analysis."
+type: dataset
+title: "Ludendorff to Stockholm, 26 July 1918: the SBi transposition key for w791"
+version: "1.0.0"
+authors:
+  - family-names: Vander Galien
+    given-names: Craig
+    affiliation: Independent researcher
+    orcid: "https://orcid.org/0009-0002-7714-2210"
+repository-code: "https://github.com/CraigVG/ludendorff-w791-key"
+license: CC-BY-4.0
+keywords:
+  - historical cryptography
+  - First World War
+  - Stockholm
+  - Satzbuch
+  - transposition

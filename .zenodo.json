@@ -1,0 +1,21 @@
+{
+  "title": "Ludendorff to Stockholm, 26 July 1918: the SBi transposition key for w791",
+  "version": "1.0.0",
+  "upload_type": "dataset",
+  "creators": [
+    {
+      "name": "Vander Galien, Craig",
+      "affiliation": "Independent researcher",
+      "orcid": "0009-0002-7714-2210"
+    }
+  ],
+  "keywords": [
+    "historical cryptography",
+    "First World War",
+    "Stockholm",
+    "Satzbuch",
+    "transposition"
+  ],
+  "license": "cc-by-4.0",
+  "description": "The 22-column key, transmitted digits and numerical replay of telegram w791, with 66 positions identified from earlier SBi evidence. George Lasry completed the reading in the WWI Cipher Repository."
+}
